@@ -1,4 +1,10 @@
-# ParcelPolicy: Return Approval Engine
+# Return Approval Engine (ParcelPolicy)
+
+- **Source:** [LeetCode – Return Approval Engine](https://leetcode.com/project/?detail=parcel-return-policy)
+- **Language:** Python 3.11
+- **Difficulty:** Hard
+- **Time Limit:** 75 min
+- **AI Agent:** Allowed
 
 ## Background
 
@@ -10,17 +16,16 @@ Fix the parser so it accepts only a flat JSON subset: strict string escapes, 64-
 
 ## What This Problem Tests
 
-- **Parsing** and grammar enforcement
-- **Input validation** and type checking
-- **Boundary conditions** and integer overflow
-- **Business rule** evaluation order
-- **Error handling** and isolation
+- Parsing and grammar enforcement
+- Input validation and type checking
+- Boundary conditions and integer overflow
+- Business rule evaluation order
+- Error handling and isolation
 
-## Metadata
+## Topics
 
-| Property | Value |
-|---|---|
-| **Difficulty** | Hard |
-| **Topics** | Debugging, Parsing, Input Validation, Boundary Conditions, Error Handling |
-| **AI Agent** | Allowed |
-| **Time Limit** | 75 min |
+- Debugging
+- Parsing
+- Input Validation
+- Boundary Conditions
+- Error Handling
